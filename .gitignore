@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Fresh measurement output (re-create with scripts/collect_ripestat.py)
+data/raw/
+
+# Office lock files and OS files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

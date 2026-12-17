@@ -1,0 +1,2 @@
+# Only needed for scripts/make_figures.py; the other scripts use the standard library.
+matplotlib>=3.7
